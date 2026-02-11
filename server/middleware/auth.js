@@ -10,7 +10,7 @@ module.exports = function(req, res, next) {
     }
 
     try {
-        const decoded = jwt.verify(token, 'ton_code_secret_jwt');
+        const decoded = jwt.verify(token, process.env.JWT_SECRET || 'secret_tikar_key');
         req.admin = decoded.admin;
         next();
     } catch (err) {
