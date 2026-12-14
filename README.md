@@ -1,23 +1,23 @@
-# Tikas – site culturel Tikar
+# Tikas - Tikar cultural website
 
-Site web full stack consacré au peuple Tikar du Cameroun : histoire et origines, dictionnaire de la langue, leçons, événements, galerie photo et formulaire de contact. Un espace d'administration protégé permet d'ajouter des mots, des leçons et des photos.
+Full-stack website about the Tikar people of Cameroon: history and origins, a dictionary of the language, lessons, events, a photo gallery and a contact form. A protected admin area lets you add words, lessons and photos.
 
 ## Stack
 
-| Partie | Technologies |
+| Part | Technologies |
 |---|---|
 | Frontend (`client/`) | React 19, React Router, React Bootstrap, Axios |
-| API (`server/`) | Node.js, Express 5, PostgreSQL (`pg`), JWT, bcryptjs, Multer (upload d'images), Helmet |
+| API (`server/`) | Node.js, Express 5, PostgreSQL (`pg`), JWT, bcryptjs, Multer (image uploads), Helmet |
 
-## Lancer en local
+## Run locally
 
-Prérequis : Node.js et une base PostgreSQL.
+Requirements: Node.js and a PostgreSQL database.
 
 ```bash
-# API (port 5000 par défaut)
+# API (port 5000 by default)
 cd server
 npm install
-# créer un fichier .env : DB_USER, DB_PASSWORD, DB_HOST, DB_PORT, DB_NAME, JWT_SECRET
+# create a .env file: DB_USER, DB_PASSWORD, DB_HOST, DB_PORT, DB_NAME, JWT_SECRET
 node index.js
 
 # Frontend
@@ -26,6 +26,6 @@ npm install
 npm start
 ```
 
-## Routes de l'API
+## API routes
 
 `/api/auth`, `/api/dictionary`, `/api/lessons`, `/api/events`, `/api/team`, `/api/messages`, `/api/gallery`
